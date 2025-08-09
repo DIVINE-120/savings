@@ -1,0 +1,14 @@
+.hero-section {
+  background-attachment: fixed;
+}
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
